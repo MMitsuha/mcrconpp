@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="mcrconpp — Interactive Minecraft RCON shell with Tab completion">
+  <defs>
+    <linearGradient id="mcr-light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FCFA"/>
+      <stop offset="52%" stop-color="#F1F8F5"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <radialGradient id="mcr-light-glow1" cx="15%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mcr-light-glow2" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#059669" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mcr-light-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#059669" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="84%" stop-color="#D97706" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mcr-light-wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="68%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="mcr-light-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="mcr-light-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#047857" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="mcr-light-right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065F46" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="mcr-light-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="mcr-light-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mcr-light-clip)">
+    <rect width="1200" height="320" fill="url(#mcr-light-bg)"/>
+    <rect width="1200" height="320" fill="url(#mcr-light-grid)"/>
+    <rect width="1200" height="320" fill="url(#mcr-light-glow1)"/>
+    <rect width="1200" height="320" fill="url(#mcr-light-glow2)"/>
+
+    <rect x="0" y="0" width="1200" height="2" fill="url(#mcr-light-accent)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#mcr-light-accent)" opacity="0.5"/>
+
+    <!-- Left Voxel RCON Cube Emblem -->
+    <g transform="translate(130, 160)">
+      <circle cx="0" cy="0" r="64" fill="none" stroke="#059669" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+      <polygon points="0,-54 48,-27 0,0 -48,-27" fill="url(#mcr-light-top)" stroke="#059669" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="-48,-27 0,0 0,54 -48,27" fill="url(#mcr-light-left)" stroke="#047857" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="48,-27 0,0 0,54 48,27" fill="url(#mcr-light-right)" stroke="#047857" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="-24" y1="-40.5" x2="24" y2="-13.5" stroke="#059669" stroke-opacity="0.3" stroke-width="1"/>
+      <line x1="24" y1="-40.5" x2="-24" y2="-13.5" stroke="#059669" stroke-opacity="0.3" stroke-width="1"/>
+      <polyline points="-34,-2 -22,10 -34,16" fill="none" stroke="#064E3B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-18" y1="22" x2="-8" y2="27" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="12" y1="10" x2="34" y2="-2" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="12" y1="22" x2="28" y2="13" stroke="#047857" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+      <line x1="12" y1="34" x2="22" y2="28.5" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="0" cy="-54" r="3.5" fill="#059669"/>
+      <circle cx="48" cy="-27" r="3" fill="#D97706"/>
+      <circle cx="0" cy="54" r="3" fill="#047857"/>
+    </g>
+
+    <!-- Center Typography -->
+    <g transform="translate(232, 0)">
+      <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#047857">MINECRAFT RCON CLIENT</text>
+      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#mcr-light-wordmark)">mcrconpp</text>
+      <text x="0" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" fill="#475569">Interactive Minecraft RCON shell with Tab completion</text>
+
+      <g transform="translate(0, 224)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="135" height="28" rx="6" fill="#D1FAE5" stroke="#10B981" stroke-opacity="0.5"/>
+        <text x="67.5" y="14" text-anchor="middle" dominant-baseline="central" fill="#065F46">C++23 · CMake</text>
+
+        <rect x="147" y="0" width="126" height="28" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.4"/>
+        <text x="210" y="14" text-anchor="middle" dominant-baseline="central" fill="#0369A1">GNU Readline</text>
+
+        <rect x="285" y="0" width="118" height="28" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45"/>
+        <text x="344" y="14" text-anchor="middle" dominant-baseline="central" fill="#92400E">Source RCON</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="868" y1="48" x2="868" y2="272" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Right RCON Terminal Panel -->
+    <g transform="translate(892, 52)">
+      <rect x="0" y="0" width="276" height="216" rx="10" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="16" cy="16" r="3.5" fill="#EF4444" fill-opacity="0.8"/>
+      <circle cx="28" cy="16" r="3.5" fill="#F59E0B" fill-opacity="0.8"/>
+      <circle cx="40" cy="16" r="3.5" fill="#10B981" fill-opacity="0.8"/>
+      <text x="262" y="20" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">rcon · tcp/25575</text>
+      <line x1="0" y1="31" x2="276" y2="31" stroke="#E2E8F0" stroke-width="1"/>
+
+      <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11">
+        <text x="14" y="54" fill="#047857">$ mcrconpp -a 127.0.0.1</text>
+        <text x="14" y="74" fill="#64748B">[info] logged in · help synced</text>
+        <text x="14" y="96" fill="#0F172A">127.0.0.1:25575 &gt; g<tspan fill="#B45309">&lt;TAB&gt;</tspan></text>
+        <text x="14" y="116" fill="#059669">gamemode  gamerule  give</text>
+        <line x1="14" y1="132" x2="262" y2="132" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="14" y="152" fill="#64748B">PACKET  id:0xBADC0DE</text>
+        <text x="14" y="172" fill="#0369A1">CMD     EXEC_COMMAND (2)</text>
+        <text x="14" y="192" fill="#B45309">COLOR   §0-§f §n §r -&gt; ANSI</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>
